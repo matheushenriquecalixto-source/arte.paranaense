@@ -14,5 +14,12 @@ botoesCurtir.forEach(function(curtir){
             }
     }
 });
+
+
+const btnTema = document.querySelector(".btn-tema");
+btnTema.addEventListener("click", mudarTema);
+function mudarTema(){
+    document.body.classList.toggle("tema-escuro");
+}
     
 
