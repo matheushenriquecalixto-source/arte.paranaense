@@ -1,47 +1,52 @@
-
-
-
-
-
-.tema-escuro{
-    --cor-fundo:#121212;
-    --cor-texto:#f5f5f5;
-    --cor-principal:#8d868b;
-    --cor-superficie:#1e1e1e;
-    --cor-card:#2b2530;
+:root {
+    --cor-fundo: #4947e9;
+    --cor-texto: #4954b9;
+    --cor-principal: #888ec2;
+    --cor-superficie: white;
+    --cor-card: #a8aff0;
+    --cor-legenda: #555555;
 }
 
+.tema-escuro {
+    --cor-fundo: #121212;
+    --cor-texto: #f5f5f5;
+    --cor-principal: #8d868b;
+    --cor-superficie: #1e1e1e;
+    --cor-card: #2b2530;
+    --cor-legenda: #cccccc;
+}
 
-
-
-
-
-body{
-    background-color:#4947e9;
-    color:#4954b9;
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
     font-family: Arial, sans-serif;
     margin: 0;
 }
 
-header{
-    background-color:#888ec2;
-    color:#9b4d83;
+header {
+    background-color: var(--cor-principal);
+    color: #9b4d83;
     text-align: center;
     padding: 30px;
 }
-h1{
+
+h1 {
     font-size: 36px;
 }
-h2{
-    color:#3B82F6;
+
+h2 {
+    color: #3B82F6;
 }
-p{
-    font-size:18px;
+
+p {
+    font-size: 18px;
     line-height: 1.6;
 }
+
 nav {
     margin-top: 20px;
 }
+
 nav a {
     color: white;
     text-decoration: none;
@@ -51,36 +56,40 @@ nav a {
     margin: 5px;
     display: inline-block;
 }
+
 nav a:hover {
-    background-color:#4947e9;
+    background-color: #4947e9;
 }
 
-main{
-    width:80%;
+main {
+    width: 80%;
     margin: auto;
+}
 
+section {
+    background-color: var(--cor-superficie);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 12px;
 }
-section{
-    background-color: white;
-    margin:20px;
-    padding:20px;
-    border-radius:12px;
-}
+
 img {
-    width:100;
+    width: 100%;
     max-width: 600px;
-    display:block;
-    margin:auto;
-    border-radius:12px;
+    display: block;
+    margin: auto;
+    border-radius: 12px;
 }
-figcaption{
+
+figcaption {
     text-align: center;
-    font-size:14px;
-    color:#555555;
-    margin-top:8px;
+    font-size: 14px;
+    color: var(--cor-legenda);
+    margin-top: 8px;
 }
+
 .card {
-    background-color: #a8aff0;
+    background-color: var(--cor-card);
     padding: 15px;
     margin: 15px 0;
     border-left: 6px solid #6b2d5c;
@@ -90,6 +99,7 @@ figcaption{
 .card h3 {
     margin-top: 0;
 }
+
 footer {
     background-color: #222222;
     color: rgb(8, 8, 8);
@@ -97,25 +107,24 @@ footer {
     padding: 20px;
     margin-top: 30px;
 }
-button{
-    background: color #6b2d5c;
+
+button {
+    background-color: #6b2d5c;
     color: rgb(14, 13, 13);
     border: none;
     padding: 10px 15px;
     border-radius: 8px;
-    cursor:pointer;
-
+    cursor: pointer;
 }
 
 button:hover {
-    background-color:#9b4d83;
+    background-color: #9b4d83;
 }
-
 
 .curtir {
     display: block;
     width: fit-content;
-    margin:20px auto;
+    margin: 20px auto;
 }
 
 .galeria {
@@ -125,16 +134,11 @@ button:hover {
     justify-content: center;
 }
 
-
-
-
 .cards-curiosidades {
     display: flex;
     gap: 20px;
     flex-wrap: wrap;
 }
-
-
 
 .btn-tema {
     position: fixed;
